@@ -3,7 +3,7 @@ After shamelessly copying from the community I think it is time to contribute so
 
 Hear I have derived example from **Head first design patterns**(an excellent resource) and added a hint(read a lot) of dependency injection. My intention was to avoid using the _new_ keyword and let spring do all my instantiations.
 I am starting with the following design patterns.
-* Decorator
+* [Decorator](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/decorator)
 * Factory
 * Observer
 * Strategy
