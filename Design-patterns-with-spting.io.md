@@ -1,3 +1,5 @@
+
+
 This is my humble attempt at creating a practical example of design patterns using dependency injection, in this case using Spring.
 After shamelessly copying from the community I think it is time to contribute something back, and this is my bid at doing so. There many resources for learning and understanding design patterns, but not many of them combine dependency injection and design patterns.
 
@@ -7,3 +9,5 @@ I am starting with the following design patterns.
 * [Factory](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/factory)
 * [Observer](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/observer)
 * [Strategy](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/strategy)
+
+Use this [postman colleaction](https://github.com/sagarvilas/design-pattern/blob/main/Design-Patterns.postman_collection.json) to test the patterns.
