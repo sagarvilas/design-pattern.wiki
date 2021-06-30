@@ -4,4 +4,5 @@ _PizzaIngredientFactory and PizzaStore uses @Lookup to inject a prototype bean i
 
 Read more about [@Lookup](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/annotation/Lookup.html)
 
+Class diagram
 ![factory](https://github.com/sagarvilas/design-pattern/blob/main/images/Factory.jpg)
