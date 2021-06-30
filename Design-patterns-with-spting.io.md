@@ -5,11 +5,11 @@
 This is my humble attempt at producing a practical example of design patterns using dependency injection, in this case using Spring.
 For years I have been shamelessly copying from the community, I think it is time to contribute something back. There many resources for learning and understanding design patterns, but not many of them combine dependency injection and design patterns.
 
-Hear I have derived example from **Head first design patterns**(an excellent resource) and added a hint(read a lot) of dependency injection. My intention was to avoid using the _new_ keyword and let spring do all my instantiations.
+Hear I have derived example from **Head first design patterns**(an excellent resource) and added a hint(read a lot) of dependency injection. My intention was to avoid using the _new_ keyword and let spring do all my instantiations. I will not make an attempt at explaining the patterns as there are ample resources which have done it way better than I can.
 I am starting with the following design patterns.
-* [Decorator](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/decorator)
-* [Factory](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/factory)
-* [Observer](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/observer)
-* [Strategy](https://github.com/sagarvilas/design-pattern/tree/main/src/main/java/com/example/pattern/strategy)
+* [Decorator](https://github.com/sagarvilas/design-pattern/wiki/Decorator)
+* [Factory](https://github.com/sagarvilas/design-pattern/wiki/Factory)
+* [Observer](https://github.com/sagarvilas/design-pattern/wiki/Observer)
+* [Strategy](https://github.com/sagarvilas/design-pattern/wiki/Strategy)
 
 Use this [postman colleaction](https://github.com/sagarvilas/design-pattern/blob/main/Design-Patterns.postman_collection.json) to test the patterns.
